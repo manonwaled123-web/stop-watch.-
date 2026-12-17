@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d1717">
+  <link rel="manifest" href="./manifest.json">
+  <title>تثبيت تطبيق نور</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: #0d1717;
+      color: #f4f1e8;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+      text-align: center;
+    }
+    main {
+      width: 100%;
+      max-width: 480px;
+      background: #172827;
+      padding: 30px 22px;
+      border-radius: 20px;
+      border: 1px solid #52675b;
+    }
+    .logo { font-size: 48px; margin-bottom: 15px; }
+    h1 { color: #d8b879; margin-bottom: 15px; }
+    p { color: #c2c9c2; line-height: 1.9; margin-bottom: 20px; }
+    button {
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      padding: 15px;
+      background: #d8b879;
+      color: #172827;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .steps {
+      text-align: right;
+      line-height: 2;
+      color: #c2c9c2;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    a { color: #d8b879; }
+    #status { margin-top: 16px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo">📲</div>
+    <h1>ثبّت تطبيق نور</h1>
+
+    <p>
+      علشان تستخدم NOOR STOPWATCH،
+      ثبّت التطبيق على جهازك وافتحه من الأيقونة.
+    </p>
+
+    <button id="installBtn">تثبيت التطبيق الآن</button>
+
+    <div class="steps">
+      <strong>لو زر التثبيت مش شغال:</strong>
+      <ol>
+        <li>افتح قائمة المتصفح ⋮</li>
+        <li>اختار Install app أو Add to Home Screen.</li>
+        <li>أكد عملية التثبيت.</li>
+        <li>افتح التطبيق من الأيقونة على جهازك.</li>
+      </ol>
+    </div>
+
+    <p id="status"></p>
+    <a href="./index.html">العودة للرئيسية</a>
+  </main>
+
+  <script src="./pwa.js"></script>
+</body>
+</html>
